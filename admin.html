@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - SMK Electronics</title>
+    <!-- CSS Dependencies -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/admin.css">
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <header class="header">
+        <div class="container header-container">
+            <a href="index.html" class="logo">
+                <img src="images/smk-logo.png" alt="SMK Electronics (Phils.) Corporation" class="logo-img" style="height:48px; width:auto; display:block;">
+            </a>
+            
+            <button class="menu-toggle" aria-label="Toggle Navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            
+            <nav class="nav">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="about.html" class="nav-link">About Us</a>
+                <a href="products.html" class="nav-link">Products & Services</a>
+                <a href="careers.html" class="nav-link">Careers</a>
+                <a href="contact.html" class="nav-link">Contact Us</a>
+                <a href="admin.html" class="nav-btn">Admin Panel</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Login Section -->
+    <section class="login-section" id="loginSection">
+        <div class="container" style="max-width: 420px; padding: 40px 0;">
+            <div class="login-card" style="background: #fff; border: 1px solid var(--border-color); border-radius: var(--radius-md); padding: 40px; box-shadow: var(--shadow-premium);">
+                <div style="text-align: center; margin-bottom: 30px;">
+                    <img src="images/smk-logo.png" alt="SMK Logo" style="height:48px; width:auto; display:block; margin:0 auto 16px auto;">
+                    <h2 style="font-size: 24px; color: var(--primary-dark); margin-bottom: 8px;">Admin Login</h2>
+                    <p style="color: var(--text-muted); font-size: 13.5px;">Enter your credentials to access the console</p>
+                </div>
+                
+                <div id="loginErrorBanner" style="display:none; background-color: #ffebe9; border: 1px solid rgba(255, 59, 48, 0.3); color: #cc2200; border-radius: 6px; padding: 12px 16px; margin-bottom: 20px; font-size: 14px;">
+                    <strong>Login Failed!</strong> Invalid username or password.
+                </div>
+                
+                <form id="loginForm">
+                    <div class="form-group">
+                        <label for="loginUser" class="form-label">Username</label>
+                        <input type="text" id="loginUser" class="form-control" placeholder="admin" required autocomplete="username">
+                    </div>
+                    
+                    <div class="form-group" style="margin-bottom: 24px;">
+                        <label for="loginPass" class="form-label">Password</label>
+                        <input type="password" id="loginPass" class="form-control" placeholder="••••••••" required autocomplete="current-password">
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary" style="width: 100%;">Authenticate</button>
+                </form>
+                
+                <div style="text-align: center; margin-top: 24px;">
+                    <a href="index.html" style="font-size: 13px; color: var(--text-muted); font-weight: 500;">&larr; Return to Home Page</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Dashboard Area -->
+    <section class="admin-layout" id="adminDashboard" style="display: none;">
+        <div class="container">
+            
+            <!-- Dashboard Title -->
+            <div class="admin-header">
+                <div class="admin-title-area">
+                    <h1>Management Dashboard</h1>
+                    <p>Review customer inquiries, job applications, and download excel reports</p>
+                </div>
+                <div style="display: flex; gap: 12px; align-items: center;">
+                    <a href="index.html" class="btn btn-secondary" style="font-size:13px; padding: 8px 16px;">&larr; Public Site</a>
+                    <button id="adminLogoutBtn" class="btn btn-primary" style="font-size:13px; padding: 8px 16px; background-color:#ff3b30; border-color:#ff3b30;">Logout</button>
+                </div>
+            </div>
+
+            <!-- Metrics Indicators -->
+            <div class="admin-metrics-grid">
+                <div class="metric-card">
+                    <div class="metric-info">
+                        <h3>Total Inquiries</h3>
+                        <div class="metric-val" id="metricTotalInquiries">0</div>
+                    </div>
+                    <div class="metric-icon-box">✉️</div>
+                </div>
+                
+                <div class="metric-card">
+                    <div class="metric-info">
+                        <h3>Unread Inquiries</h3>
+                        <div class="metric-val" id="metricUnreadInquiries">0</div>
+                    </div>
+                    <div class="metric-icon-box">🔔</div>
+                </div>
+                
+                <div class="metric-card">
+                    <div class="metric-info">
+                        <h3>Total Applicants</h3>
+                        <div class="metric-val" id="metricTotalApplications">0</div>
+                    </div>
+                    <div class="metric-icon-box">👤</div>
+                </div>
+                
+                <div class="metric-card">
+                    <div class="metric-info">
+                        <h3>Pending Apps</h3>
+                        <div class="metric-val" id="metricPendingApplications">0</div>
+                    </div>
+                    <div class="metric-icon-box">⏳</div>
+                </div>
+            </div>
+
+            <!-- Tabbed Table Area -->
+            <div class="admin-tabs-section">
+                <!-- Header with tabs and export controls -->
+                <div class="admin-tabs-header">
+                    <div class="admin-tabs">
+                        <button class="admin-tab-btn active" id="tabInquiries">Inquiries Database</button>
+                        <button class="admin-tab-btn" id="tabApplications">Careers Database</button>
+                    </div>
+                    
+                    <div class="admin-actions-bar">
+                        <div class="admin-search-wrapper">
+                            <span class="admin-search-icon">🔍</span>
+                            <input type="text" class="admin-search-input" id="adminSearch" placeholder="Search records...">
+                        </div>
+                        <button class="admin-export-btn" id="adminExport">
+                            <span>📊</span> Export to Excel
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Table Content Container -->
+                <div class="admin-table-container">
+                    <table class="admin-table">
+                        <thead>
+                            <tr id="tableHeaderRow">
+                                <!-- Headers populated dynamically -->
+                            </tr>
+                        </thead>
+                        <tbody id="tableBody">
+                            <!-- Rows populated dynamically -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Modal Details Drawer (details popup) -->
+    <div class="admin-modal" id="detailsModal">
+        <div class="admin-modal-card">
+            <div class="admin-modal-header">
+                <h3 class="admin-modal-title" id="modalTitle">Record Details</h3>
+                <button class="admin-modal-close" id="modalClose" aria-label="Close modal">&times;</button>
+            </div>
+            <div class="admin-modal-body">
+                <div class="modal-details-grid" id="modalDetailsGrid">
+                    <!-- Populated dynamically -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer Section -->
+    <footer class="footer">
+        <div class="container footer-bottom" style="border:none; padding-top:0;">
+            <p>&copy; 2026 SMK Electronics (Phils.) Corporation. Admin Console. Authorized Access Only.</p>
+        </div>
+    </footer>
+
+    <!-- JS Scripts -->
+    <script src="js/db.js"></script>
+    <script src="js/email-simulator.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/admin.js"></script>
+</body>
+</html>

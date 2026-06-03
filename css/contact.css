@@ -1,0 +1,240 @@
+/* 
+ * SMK Electronics (Phils.) Corporation - Contact Page Styles
+ * File: css/contact.css
+ */
+
+/* Contact Page Grid */
+.contact-page-grid {
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    gap: 50px;
+}
+
+/* Info Side Panel */
+.contact-info-panel {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.contact-info-card {
+    background-color: #fff;
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+    padding: 30px;
+    box-shadow: var(--shadow-sm);
+}
+
+.contact-detail-group {
+    display: flex;
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+.contact-detail-group:last-child {
+    margin-bottom: 0;
+}
+
+.contact-detail-icon {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background-color: var(--primary-light);
+    color: var(--primary);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    flex-shrink: 0;
+}
+
+.contact-detail-info h4 {
+    font-size: 16px;
+    color: var(--primary-dark);
+    margin-bottom: 4px;
+}
+
+.contact-detail-info p {
+    color: var(--text-muted);
+    font-size: 14.5px;
+    line-height: 1.5;
+}
+
+/* Map Mockup Component */
+.map-container-mock {
+    width: 100%;
+    height: 250px;
+    background-color: #e5e9f0;
+    border-radius: var(--radius-sm);
+    overflow: hidden;
+    position: relative;
+    border: 1px solid var(--border-color);
+    margin-top: 20px;
+}
+
+/* Simulated grid overlay for map */
+.map-mock-bg {
+    width: 100%;
+    height: 100%;
+    background-image: 
+        radial-gradient(#cdd3e1 1px, transparent 1px),
+        linear-gradient(to right, rgba(0,0,0,0.02) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(0,0,0,0.02) 1px, transparent 1px);
+    background-size: 16px 16px, 40px 40px, 40px 40px;
+    position: relative;
+}
+
+.map-mock-road {
+    position: absolute;
+    background-color: #ffffff;
+    box-shadow: inset 0 0 4px rgba(0,0,0,0.05);
+}
+
+.map-road-h1 { top: 40%; left: 0; width: 100%; height: 24px; }
+.map-road-v1 { top: 0; left: 30%; width: 28px; height: 100%; }
+.map-road-v2 { top: 0; left: 70%; width: 24px; height: 100%; }
+
+.map-mock-park {
+    position: absolute;
+    top: 10%;
+    left: 45%;
+    width: 20%;
+    height: 25%;
+    background-color: #d2edd5;
+    border-radius: 4px;
+    border: 1px dashed #b5e0bb;
+}
+
+.map-mock-pin-label {
+    position: absolute;
+    top: calc(40% - 40px);
+    left: calc(30% + 14px);
+    transform: translate(-50%, -100%);
+    background-color: var(--primary-dark);
+    color: #fff;
+    padding: 6px 12px;
+    border-radius: 4px;
+    font-size: 10px;
+    font-weight: 700;
+    white-space: nowrap;
+    box-shadow: var(--shadow-md);
+}
+
+.map-mock-pin-label::after {
+    content: '';
+    position: absolute;
+    bottom: -6px;
+    left: 50%;
+    transform: translateX(-50%);
+    border-width: 6px 6px 0 6px;
+    border-style: solid;
+    border-color: var(--primary-dark) transparent transparent transparent;
+}
+
+.map-mock-pin {
+    position: absolute;
+    top: 40%;
+    left: 30%;
+    width: 28px;
+    height: 28px;
+    transform: translate(-7px, -14px); /* centered on intersection */
+    cursor: pointer;
+    z-index: 5;
+}
+
+.map-mock-pin::before {
+    content: '📍';
+    font-size: 24px;
+    display: block;
+    animation: bouncePin 2s infinite;
+}
+
+@keyframes bouncePin {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-6px); }
+}
+
+.map-mock-controls {
+    position: absolute;
+    bottom: 12px;
+    right: 12px;
+    background-color: #fff;
+    border-radius: 4px;
+    box-shadow: var(--shadow-sm);
+    display: flex;
+    flex-direction: column;
+    border: 1px solid var(--border-color);
+}
+
+.map-mock-btn {
+    width: 28px;
+    height: 28px;
+    background: none;
+    border: none;
+    font-size: 16px;
+    font-weight: bold;
+    color: var(--text-main);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.map-mock-btn:first-child {
+    border-bottom: 1px solid var(--border-color);
+}
+
+.map-mock-btn:hover {
+    background-color: var(--bg-alt);
+}
+
+/* Contact Form Container */
+.contact-form-card {
+    background-color: #fff;
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+    padding: 40px;
+    box-shadow: var(--shadow-sm);
+}
+
+.contact-form-title {
+    font-size: 22px;
+    color: var(--primary-dark);
+    margin-bottom: 8px;
+}
+
+.contact-form-subtitle {
+    font-size: 14px;
+    color: var(--text-muted);
+    margin-bottom: 24px;
+}
+
+/* Inline Form Notifications */
+.form-success-banner {
+    display: none;
+    background-color: #e8f7f0;
+    border: 1px solid #a3e0c1;
+    color: #00703c;
+    border-radius: var(--radius-sm);
+    padding: 16px;
+    margin-bottom: 24px;
+    font-size: 14px;
+}
+
+.form-success-banner.show {
+    display: block;
+}
+
+/* Responsive Contact Styling */
+@media (max-width: 992px) {
+    .contact-page-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+}
+
+@media (max-width: 576px) {
+    .contact-form-card, .contact-info-card {
+        padding: 24px;
+    }
+}

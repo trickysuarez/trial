@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - SMK Electronics (Phils.) Corporation</title>
+    <meta name="description" content="Contact SMK Electronics in Clark Freeport Zone, Pampanga, Philippines. Send inquiries for our electronics manufacturing services or request technical audits.">
+    <!-- CSS Dependencies -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/contact.css">
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <header class="header">
+        <div class="container header-container">
+            <a href="index.html" class="logo">
+                <img src="images/smk-logo.png" alt="SMK Electronics (Phils.) Corporation" class="logo-img" style="height:48px; width:auto; display:block;">
+            </a>
+            
+            <button class="menu-toggle" aria-label="Toggle Navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            
+            <nav class="nav">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="about.html" class="nav-link">About Us</a>
+                <a href="products.html" class="nav-link">Products & Services</a>
+                <a href="careers.html" class="nav-link">Careers</a>
+                <a href="contact.html" class="nav-link">Contact Us</a>
+                <a href="admin.html" class="nav-btn">Admin Panel</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Banner -->
+    <section class="page-banner">
+        <div class="container">
+            <h1>Contact Us</h1>
+            <p>Get in touch with our sales, technical support, or human resources teams in Cavite</p>
+        </div>
+    </section>
+
+    <!-- Contact Grid Section -->
+    <section class="section">
+        <div class="container contact-page-grid">
+            
+            <!-- Left Side: Contact Information & Interactive Map -->
+            <div class="contact-info-panel">
+                <div>
+                    <span class="section-subtitle">Office Location</span>
+                    <h2 style="font-size:32px; color:var(--primary-dark); margin-bottom:20px;">Get In Touch</h2>
+                    <p style="color:var(--text-muted); line-height:1.6;">Our primary manufacturing plants and administrative headquarters are located in Clark Freeport Zone, Pampanga. Visitors and auditors are requested to schedule visits at least one week in advance.</p>
+                </div>
+                
+                <div class="contact-info-card">
+                    <!-- Address -->
+                    <div class="contact-detail-group">
+                        <div class="contact-detail-icon">📍</div>
+                        <div class="contact-detail-info">
+                            <h4>Company Address</h4>
+                            <p>Lot C4, CPIP Compound, MA Roxas Highway, Clark Freeport Zone, Pampanga 2023, Philippines</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Phone Numbers -->
+                    <div class="contact-detail-group">
+                        <div class="contact-detail-icon">📞</div>
+                        <div class="contact-detail-info">
+                            <h4>Contact Numbers</h4>
+                            <p><strong>Phone:</strong> +63 45 599 5780</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Email Addresses -->
+                    <div class="contact-detail-group">
+                        <div class="contact-detail-icon">✉️</div>
+                        <div class="contact-detail-info">
+                            <h4>Email Addresses</h4>
+                            <p><strong>Sales &amp; Inquiries:</strong> <a href="mailto:inquiry@smk.co.jp">inquiry@smk.co.jp</a><br><strong>Human Resources:</strong> <a href="mailto:careers@smk.co.jp">careers@smk.co.jp</a></p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Interactive Mock Map Component -->
+                <div>
+                    <h3 style="font-size:18px; color:var(--primary-dark); margin-bottom:10px;">Facility Location Map</h3>
+                    <div class="map-container-mock">
+                        <div class="map-mock-bg">
+                            <!-- Simulated Roads -->
+                            <div class="map-mock-road map-road-h1"></div>
+                            <div class="map-mock-road map-road-v1"></div>
+                            <div class="map-mock-road map-road-v2"></div>
+                            
+                            <!-- Simulated Park/Zone -->
+                            <div class="map-mock-park"></div>
+                            
+                            <!-- Pin and Tooltip -->
+                            <div class="map-mock-pin-label" id="mapPinLabel">SMK Electronics — Clark Freeport Zone, Pampanga</div>
+                            <div class="map-mock-pin" id="mapPin" title="Click to view details"></div>
+                            
+                            <!-- Map Controls -->
+                            <div class="map-mock-controls">
+                                <button class="map-mock-btn" id="zoomIn" title="Zoom In">+</button>
+                                <button class="map-mock-btn" id="zoomOut" title="Zoom Out">-</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Side: Contact Form Card -->
+            <div class="contact-form-card">
+                <h3 class="contact-form-title">Business Inquiry Form</h3>
+                <p class="contact-form-subtitle">Please complete the form below to send an email notification to our sales desk. You will receive an automatic acknowledgment email shortly.</p>
+                
+                <!-- Success Banner (hidden by default) -->
+                <div class="form-success-banner" id="formSuccessBanner">
+                    <strong>Message Sent Successfully!</strong><br>
+                    A sales notification email was sent to <strong style="color:var(--primary)">inquiry@smk.co.jp</strong> and a confirmation copy has been routed back to your email address.
+                </div>
+                
+                <form id="contactForm">
+                    <div class="form-group">
+                        <label for="name" class="form-label">Full Name *</label>
+                        <input type="text" id="name" class="form-control" placeholder="Juan Dela Cruz" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="companyName" class="form-label">Company Name</label>
+                        <input type="text" id="companyName" class="form-control" placeholder="e.g., JDC Tech Solutions">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email" class="form-label">Email Address *</label>
+                        <input type="email" id="email" class="form-control" placeholder="juan.delacruz@company.com" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="phone" class="form-label">Contact Number</label>
+                        <input type="tel" id="phone" class="form-control" placeholder="0917-123-4567">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="subject" class="form-label">Subject *</label>
+                        <input type="text" id="subject" class="form-control" placeholder="e.g. SMT Solder Reflow audit request" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="message" class="form-label">Message *</label>
+                        <textarea id="message" class="form-control" placeholder="Please write details of your manufacturing request, product dimensions, or target volumes..." required></textarea>
+                    </div>
+                    
+                    <!-- Google reCAPTCHA Simulator Container -->
+                    <div class="form-group">
+                        <label class="form-label">Security Verification *</label>
+                        <div id="recaptchaContainer"></div>
+                    </div>
+
+                    <!-- Data Privacy Consent Checklist -->
+                    <div class="form-group" style="display: flex; gap: 10px; align-items: flex-start; margin-top: 24px;">
+                        <input type="checkbox" id="dataConsent" style="margin-top: 5px;" required>
+                        <label for="dataConsent" style="font-size: 12px; color: var(--text-muted); line-height: 1.4; cursor:pointer;">
+                            I consent to the collection and processing of my contact information by SMK Electronics for the sole purpose of responding to my business inquiry in compliance with the 
+                            <strong>Philippines Data Privacy Act (DPA) of 2012</strong>.
+                        </label>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 10px;">Send Message</button>
+                </form>
+            </div>
+            
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-about">
+                <a href="index.html" class="logo">
+                    <img src="images/smk-logo.png" alt="SMK Electronics (Phils.) Corporation" class="logo-img" style="height:40px; width:auto; display:block; filter:brightness(0) invert(1);">
+                </a>
+                <p class="footer-desc">A leading developer and manufacturer of electronic assemblies, RF units, and components, delivering Japanese precision from Clark Freeport Zone, Pampanga, Philippines.</p>
+                <div class="footer-socials">
+                    <a href="#" class="footer-social-icon" aria-label="Facebook">FB</a>
+                    <a href="#" class="footer-social-icon" aria-label="LinkedIn">LN</a>
+                    <a href="#" class="footer-social-icon" aria-label="Twitter">TW</a>
+                </div>
+            </div>
+            
+            <div>
+                <h3 class="footer-title">Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="index.html" class="footer-link">Home</a></li>
+                    <li><a href="about.html" class="footer-link">About Us</a></li>
+                    <li><a href="products.html" class="footer-link">Products & Services</a></li>
+                    <li><a href="careers.html" class="footer-link">Careers</a></li>
+                    <li><a href="contact.html" class="footer-link">Contact Us</a></li>
+                </ul>
+            </div>
+            
+            <div>
+                <h3 class="footer-title">Legal Pages</h3>
+                <ul class="footer-links">
+                    <li><a href="privacy.html" class="footer-link">Privacy Policy</a></li>
+                    <li><a href="terms.html" class="footer-link">Terms & Conditions</a></li>
+                </ul>
+            </div>
+            
+            <div>
+                <h3 class="footer-title">Contact Pampanga Office</h3>
+                <div class="footer-contact-item">
+                    <span class="footer-contact-icon">📍</span>
+                    <span>Lot C4, CPIP Compound, MA Roxas Highway, Clark Freeport Zone, Pampanga 2023, Philippines</span>
+                </div>
+                <div class="footer-contact-item">
+                    <span class="footer-contact-icon">📞</span>
+                    <span>+63 45 599 5780</span>
+                </div>
+                <div class="footer-contact-item">
+                    <span class="footer-contact-icon">✉️</span>
+                    <span>inquiry@smk.co.jp</span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="container footer-bottom">
+            <p>&copy; 2026 SMK Electronics (Phils.) Corporation. All Rights Reserved.</p>
+            <div class="footer-bottom-links">
+                <a href="privacy.html" class="footer-bottom-link">Privacy Policy</a>
+                <a href="terms.html" class="footer-bottom-link">Terms of Service</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JS Scripts -->
+    <script src="js/db.js"></script>
+    <script src="js/email-simulator.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/contact.js"></script>
+</body>
+</html>

@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Careers - SMK Electronics (Phils.) Corporation</title>
+    <meta name="description" content="Join the engineering and manufacturing team at SMK Electronics in Cavite. Explore career opportunities, upload your resume, and apply today.">
+    <!-- CSS Dependencies -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/careers.css">
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <header class="header">
+        <div class="container header-container">
+            <a href="index.html" class="logo">
+                <img src="images/smk-logo.png" alt="SMK Electronics (Phils.) Corporation" class="logo-img" style="height:48px; width:auto; display:block;">
+            </a>
+            
+            <button class="menu-toggle" aria-label="Toggle Navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            
+            <nav class="nav">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="about.html" class="nav-link">About Us</a>
+                <a href="products.html" class="nav-link">Products & Services</a>
+                <a href="careers.html" class="nav-link">Careers</a>
+                <a href="contact.html" class="nav-link">Contact Us</a>
+                <a href="admin.html" class="nav-btn">Admin Panel</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Banner -->
+    <section class="page-banner">
+        <div class="container">
+            <h1>Career Opportunities</h1>
+            <p>Develop your technical skills and build a rewarding career in global electronics manufacturing</p>
+        </div>
+    </section>
+
+    <!-- Job Board & Application Form Section -->
+    <section class="section" id="application-form-section">
+        <div class="container job-board-grid">
+            
+            <!-- Left Side: Job Board -->
+            <div>
+                <span class="section-subtitle">Join Our Team</span>
+                <h2 style="font-size: 32px; color:var(--primary-dark); margin-bottom: 24px;">Current Job Openings</h2>
+                
+                <div class="job-listings">
+                    <!-- Job Card 1 -->
+                    <div class="job-card active">
+                        <div class="job-header">
+                            <h3 class="job-title">Quality Assurance Engineer</h3>
+                            <span class="job-dept">QA Dept</span>
+                        </div>
+                        <div class="job-meta">
+                            <div class="job-meta-item"><span>📍</span> Clark Freeport Zone, Pampanga</div>
+                            <div class="job-meta-item"><span>💼</span> Full-Time</div>
+                        </div>
+                        <p class="job-desc">We are looking for a Quality Assurance Engineer to manage process control and component audits. Experience with ISO 9001:2015, failure mode effects analysis (FMEA), and coordinate measuring machines (CMM) is required.</p>
+                        <button class="btn btn-secondary btn-apply-job" style="margin-top: 16px; padding: 6px 16px; font-size:13px;">Apply Now</button>
+                    </div>
+
+                    <!-- Job Card 2 -->
+                    <div class="job-card">
+                        <div class="job-header">
+                            <h3 class="job-title">SMT Operator</h3>
+                            <span class="job-dept">Production</span>
+                        </div>
+                        <div class="job-meta">
+                            <div class="job-meta-item"><span>📍</span> Clark Freeport Zone, Pampanga</div>
+                            <div class="job-meta-item"><span>💼</span> Full-Time (Shifting)</div>
+                        </div>
+                        <p class="job-desc">Responsible for setting up and operating high-speed Fuji or Yamaha pick-and-place machines. Candidates must be high school grads, tech graduates, or possess relevant vocational training.</p>
+                        <button class="btn btn-secondary btn-apply-job" style="margin-top: 16px; padding: 6px 16px; font-size:13px;">Apply Now</button>
+                    </div>
+
+                    <!-- Job Card 3 -->
+                    <div class="job-card">
+                        <div class="job-header">
+                            <h3 class="job-title">Process Engineer</h3>
+                            <span class="job-dept">Engineering</span>
+                        </div>
+                        <div class="job-meta">
+                            <div class="job-meta-item"><span>📍</span> Clark Freeport Zone, Pampanga</div>
+                            <div class="job-meta-item"><span>💼</span> Full-Time</div>
+                        </div>
+                        <p class="job-desc">Responsible for configuring SMT temperature profiles, optimizing wave solder setups, and designing production floor layouts. Degree in Electronics or Mechanical Engineering required.</p>
+                        <button class="btn btn-secondary btn-apply-job" style="margin-top: 16px; padding: 6px 16px; font-size:13px;">Apply Now</button>
+                    </div>
+
+                    <!-- Job Card 4 -->
+                    <div class="job-card">
+                        <div class="job-header">
+                            <h3 class="job-title">Production Operator</h3>
+                            <span class="job-dept">Assembly</span>
+                        </div>
+                        <div class="job-meta">
+                            <div class="job-meta-item"><span>📍</span> Clark Freeport Zone, Pampanga</div>
+                            <div class="job-meta-item"><span>💼</span> Full-Time (Shifting)</div>
+                        </div>
+                        <p class="job-desc">Perform manual electronic component insertion, wiring harness sorting, visual audits, and box-build packaging. Open to entry-level candidates; training is provided on-site.</p>
+                        <button class="btn btn-secondary btn-apply-job" style="margin-top: 16px; padding: 6px 16px; font-size:13px;">Apply Now</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Side: Sticky Application Form -->
+            <div class="application-form-card">
+                <div id="formCardContent">
+                    <h3 class="app-form-title">Employment Inquiry Form</h3>
+                    <p class="app-form-subtitle">Fill in the fields below and attach your Resume/CV to submit your application.</p>
+                    
+                    <form id="careerForm">
+                        <div class="form-group">
+                            <label for="fullName" class="form-label">Full Name *</label>
+                            <input type="text" id="fullName" class="form-control" placeholder="Juan Dela Cruz" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email" class="form-label">Email Address *</label>
+                            <input type="email" id="email" class="form-control" placeholder="juan.delacruz@example.com" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="phone" class="form-label">Contact Number *</label>
+                            <input type="tel" id="phone" class="form-control" placeholder="0917-123-4567" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="position" class="form-label">Position Applied For *</label>
+                            <select id="position" class="form-control" required>
+                                <option value="" disabled selected>Select a position</option>
+                                <option value="Quality Assurance Engineer">Quality Assurance Engineer</option>
+                                <option value="SMT Operator">SMT Operator</option>
+                                <option value="Process Engineer">Process Engineer</option>
+                                <option value="Production Operator">Production Operator</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message" class="form-label">Cover Letter / Message</label>
+                            <textarea id="message" class="form-control" placeholder="Tell us briefly about your qualifications and career goals..."></textarea>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label class="form-label">Upload Resume/CV *</label>
+                            <div class="file-upload-wrapper">
+                                <div class="file-upload-dropzone" id="resumeDropzone">
+                                    <span class="file-upload-icon">📤</span>
+                                    <span class="file-upload-text">Drag & Drop Resume here or Click to Browse</span>
+                                    <span class="file-upload-help">Supported formats: PDF, DOC, DOCX (Max 5MB)</span>
+                                    <input type="file" id="resumeUpload" class="file-upload-input" accept=".pdf,.doc,.docx">
+                                </div>
+                                <div class="file-selected-badge" id="fileSelectedBadge">
+                                    <div class="file-selected-info" id="fileSelectedInfo"></div>
+                                    <button class="file-remove-btn" id="fileRemoveBtn" aria-label="Remove File">&times;</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Data Privacy Act Consent Checkbox -->
+                        <div class="form-group" style="display: flex; gap: 10px; align-items: flex-start; margin-top: 24px;">
+                            <input type="checkbox" id="privacyConsent" style="margin-top: 5px;" required>
+                            <label for="privacyConsent" style="font-size: 12px; color: var(--text-muted); line-height: 1.4; cursor:pointer;">
+                                I explicitly agree to the collection, storage, and processing of my application details and resume in compliance with the 
+                                <strong>Philippines Data Privacy Act of 2012 (R.A. 10173)</strong> for recruitment purposes.
+                            </label>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 10px;">Submit Application</button>
+                    </form>
+                </div>
+
+                <!-- Success Screen (Hidden by default) -->
+                <div class="careers-success-msg" id="careersSuccessMsg" style="display: none;">
+                    <div class="careers-success-icon">✓</div>
+                    <h3 style="font-size: 22px; color:var(--primary-dark); margin-bottom: 12px;">Application Submitted!</h3>
+                    <p style="color:var(--text-muted); font-size: 14.5px; margin-bottom: 24px; line-height: 1.5;">
+                        Thank you for applying. A confirmation log and email have been sent to our Human Resources mailbox at 
+                        <strong style="color: var(--primary);">careers@smk.co.jp</strong>.
+                    </p>
+                    <button class="btn btn-secondary" onclick="window.location.reload()" style="width: 100%">Submit Another Application</button>
+                </div>
+            </div>
+            
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-about">
+                <a href="index.html" class="logo">
+                    <img src="images/smk-logo.png" alt="SMK Electronics (Phils.) Corporation" class="logo-img" style="height:40px; width:auto; display:block; filter:brightness(0) invert(1);">
+                </a>
+                <p class="footer-desc">A leading developer and manufacturer of electronic assemblies, RF units, and components, delivering Japanese precision from Clark Freeport Zone, Pampanga, Philippines.</p>
+                <div class="footer-socials">
+                    <a href="#" class="footer-social-icon" aria-label="Facebook">FB</a>
+                    <a href="#" class="footer-social-icon" aria-label="LinkedIn">LN</a>
+                    <a href="#" class="footer-social-icon" aria-label="Twitter">TW</a>
+                </div>
+            </div>
+            
+            <div>
+                <h3 class="footer-title">Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="index.html" class="footer-link">Home</a></li>
+                    <li><a href="about.html" class="footer-link">About Us</a></li>
+                    <li><a href="products.html" class="footer-link">Products & Services</a></li>
+                    <li><a href="careers.html" class="footer-link">Careers</a></li>
+                    <li><a href="contact.html" class="footer-link">Contact Us</a></li>
+                </ul>
+            </div>
+            
+            <div>
+                <h3 class="footer-title">Legal Pages</h3>
+                <ul class="footer-links">
+                    <li><a href="privacy.html" class="footer-link">Privacy Policy</a></li>
+                    <li><a href="terms.html" class="footer-link">Terms & Conditions</a></li>
+                </ul>
+            </div>
+            
+            <div>
+                <h3 class="footer-title">Contact Pampanga Office</h3>
+                <div class="footer-contact-item">
+                    <span class="footer-contact-icon">📍</span>
+                    <span>Lot C4, CPIP Compound, MA Roxas Highway, Clark Freeport Zone, Pampanga 2023, Philippines</span>
+                </div>
+                <div class="footer-contact-item">
+                    <span class="footer-contact-icon">📞</span>
+                    <span>+63 45 599 5780</span>
+                </div>
+                <div class="footer-contact-item">
+                    <span class="footer-contact-icon">✉️</span>
+                    <span>inquiry@smk.co.jp</span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="container footer-bottom">
+            <p>&copy; 2026 SMK Electronics (Phils.) Corporation. All Rights Reserved.</p>
+            <div class="footer-bottom-links">
+                <a href="privacy.html" class="footer-bottom-link">Privacy Policy</a>
+                <a href="terms.html" class="footer-bottom-link">Terms of Service</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JS Scripts -->
+    <script src="js/db.js"></script>
+    <script src="js/email-simulator.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/careers.js"></script>
+</body>
+</html>
